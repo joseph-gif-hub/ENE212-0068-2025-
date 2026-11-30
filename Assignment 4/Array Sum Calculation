@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int arr[] = {2, 5 , 8};
+    int sum;
+    sum = arr[0] + arr[1] + arr[2];
+
+    printf("The sum of all elements stored  in the array is %d ", sum);
+    return 0;
+}
