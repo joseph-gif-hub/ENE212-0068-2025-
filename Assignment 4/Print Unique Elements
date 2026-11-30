@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+int main() {
+    int n, count;
+
+    printf("Print all unique elements of an array:\n");
+    printf("Input the number of elements to be stored in the array: ");
+    scanf("%d", &n);
+
+    int arr[n];
+    printf("Input %d elements in the array :\n", n);
+    for (int i = 0; i < n; i++) {
+        printf("element - %d : ", i);
+        scanf("%d", &arr[i]);
+    }
+
+    printf("The unique elements found in the array are: ");
+
+    for (int i = 0; i < n; i++) {
+        count = 0; // Reset duplicate counter for each new element
+
+        for (int j = 0; j < n; j++) {
+            // Check if a different index holds the exact same value
+            if (i != j && arr[i] == arr[j]) {
+                count++;
+                break; // No need to keep checking once a duplicate is found
+            }
+        }
+
+        if (count == 0) {
+            printf("%d ", arr[i]);
+        }
+    }
+
+    printf("\n");
+    return 0;
+}
